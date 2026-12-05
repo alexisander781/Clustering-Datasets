@@ -146,28 +146,27 @@ Go [**`here`**](https://github.com/milaan9/Clustering-Datasets) if you aren't he
 
 ### How can I use these datasets without an Internet connection? <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="20" />
 
-1. Go [**`here`**](https://github.com/milaan9/Clustering-Datasets) and click the big green ➞ **`Code`** button in the top right of the page, then click ➞ [**`Download ZIP`**](https://github.com/milaan9/Clustering-Datasets/archive/refs/heads/main.zip).
-
+1. Go to the provided link: "https://github.com/milaan9/Clustering-Datasets" and click the code button in the top right of the page to download the ZIP file: "https://github.com/milaan9/Clustering-Datasets/archive/refs/heads/main.zip".
     ![Download ZIP](dnld_rep.png) 
 
-2. Extract the ZIP and open it. Unfortunately I don't have any more specific instructions because how exactly this is done depends on which operating system you run.
+3. Extract the ZIP and open it. Unfortunately I don't have any more specific instructions because how exactly this is done depends on which operating system you run.
     
 If you have git and you know how to use it, you can also clone the repository instead of downloading a zip and extracting it. An advantage with doing it this way is that you don't need to download the whole tutorial again to get the latest version of it, all you need to do is to pull with git and run ipython notebook again.
 
 ---
 
-## Authors ✍️
+## Authors Note
 
-I'm Dr. Milaan Parmar and I have written this tutorial. If you think you can add/correct/edit and enhance this tutorial you are most welcome🙏
+I'm Dr. Milaan Parmar and I have written this tutorial. If you think you can add/correct/edit and enhance this tutorial you are most welcome
 
 See [github's contributors page](https://github.com/milaan9/Clustering-Datasets/graphs/contributors) for details.
 
 If you have trouble with this tutorial please tell me about it by [Create an issue on GitHub](https://github.com/milaan9/Clustering-Datasets/issues/new). and I'll make this tutorial better. This is probably the best choice if you had trouble following the tutorial, and something in it should be explained better. You will be asked to create a GitHub account if you don't already have one.
 
-If you like this tutorial, please [give it a ⭐ star](https://github.com/milaan9/Clustering-Datasets).
+If you like this tutorial, please give it a star on this repository "https://github.com/milaan9/Clustering-Datasets".
 
 ---
 
-## Licence 📜
+## Licence 
 
 You may use this tutorial freely at your own risk. See [LICENSE](./LICENSE).
