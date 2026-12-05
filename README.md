@@ -146,8 +146,7 @@ Go [**`here`**](https://github.com/milaan9/Clustering-Datasets) if you aren't he
 
 ### How can I use these datasets without an Internet connection? <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="20" />
 
-1. Go to the provided link: "https://github.com/milaan9/Clustering-Datasets" and click the code button in the top right of the page to download the ZIP file: "https://github.com/milaan9/Clustering-Datasets/archive/refs/heads/main.zip".
-    ![Download ZIP](dnld_rep.png) 
+1. Go to the provided link: "https://github.com/milaan9/Clustering-Datasets" and click the code button in the top right of the page to download the ZIP file: "https://github.com/milaan9/Clustering-Datasets/archive/refs/heads/main.zip". 
 
 3. Extract the ZIP and open it. Unfortunately I don't have any more specific instructions because how exactly this is done depends on which operating system you run.
     
